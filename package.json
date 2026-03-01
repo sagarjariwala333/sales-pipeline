@@ -1,0 +1,26 @@
+{
+  "name": "insta-pipeline",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch mastra/index.ts",
+    "build": "tsc",
+    "start": "node dist/mastra/index.js"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^3.0.37",
+    "@mastra/core": "^1.8.0",
+    "@openrouter/ai-sdk-provider": "^2.2.3",
+    "@openrouter/sdk": "^0.9.11",
+    "mastra": "^1.3.5",
+    "playwright": "^1.58.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
